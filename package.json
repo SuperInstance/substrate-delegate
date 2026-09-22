@@ -1,0 +1,19 @@
+{
+  "name": "@superinstance/substrate-delegate",
+  "version": "0.1.0",
+  "description": "DELEGATE opcode (R10): grant a capability to another node.",
+  "main": "index.js",
+  "types": "index.d.ts",
+  "keywords": [
+    "delegate",
+    "capability",
+    "substrate",
+    "jev-quilt",
+    "doctrine"
+  ],
+  "author": "SuperInstance",
+  "license": "MIT",
+  "dependencies": {
+    "@superinstance/observation-primitive": "file:../observation-primitive"
+  }
+}
